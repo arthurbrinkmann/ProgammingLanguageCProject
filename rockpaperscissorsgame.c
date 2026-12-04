@@ -9,22 +9,22 @@ int game(char you, char computer)
     if (you == computer)
         return -1;
 
-    if (you == 's' && computer == 'p')
+    if (you == 'r' && computer == 'p')
         return 0;
 
-    else if (you == 'p' && computer == 's')
+    else if (you == 'p' && computer == 'r')
         return 1;
 
-    if (you == 's' && computer == 'z')
+    if (you == 'r' && computer == 's')
         return 1;
 
-    else if (you == 'z' && computer == 's')
+    else if (you == 's' && computer == 'r')
         return 0;
 
-    if (you == 'p' && computer == 'z')
+    if (you == 'p' && computer == 's')
         return 0;
 
-    else if (you == 'z' && computer == 'p')
+    else if (you == 's' && computer == 'p')
         return 1;
 
     return -2; // Invalid input
@@ -41,18 +41,18 @@ int main()
     n = rand() % 100;
 
     if (n < 33)
-        computer = 's';
+        computer = 'r';
     else if (n < 66)
         computer = 'p';
     else
-        computer = 'z';
+        computer = 's';
 
-    printf("\nEnter s for STONE, p for PAPER and z for SCISSOR: ");
+    printf("\nEnter r for ROCK, p for PAPER and s for SCISSOR: ");
 
     scanf(" %c", &you);
 
-    if (you != 's' && you != 'p' && you != 'z') {
-        printf("Invalid choice! Please enter s, p, or z.\n");
+    if (you != 'r' && you != 'p' && you != 's') {
+        printf("Invalid choice! Please enter r, p, or s.\n");
         return 1;
     }
 
