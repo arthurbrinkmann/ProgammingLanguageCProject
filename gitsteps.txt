@@ -1,0 +1,29 @@
+#
+cloning will clone to your local folder or whenever
+
+forking is forking to your own repo
+#CLONING TO A REPO
+git clone url path =  will clone to your folder your in windows git bash
+# ADDING BACK TO REPO
+git add . 
+git commit -m "Testing Pushing back to gitlab"
+$ git push origin master
+
+# PUSHING TO A SPECIFIC BRANCH
+
+$ git checkout -b TestingCreatingANewBranch OR git checkout -b master
+$ git add .
+$ git commit -m "Testing pushing new file with new branch"
+$ git push -u origin TestingCreatingANewBranch 
+
+
+
+#CHECKING OUT A SPECIFIC BRANCH
+$ git checkout TestingCreatingANewBranch 
+$ git checkout master
+
+
+
+
+PS C:\ProgammingLanguageCProject> gcc helloworld.c -o helloworld
+PS C:\ProgammingLanguageCProject> .\helloworld.exe
