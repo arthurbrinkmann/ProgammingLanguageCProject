@@ -3,6 +3,7 @@ cloning will clone to your local folder or whenever
 
 forking is forking to your own repo
 #CLONING TO A REPO
+Make the Repo First in Github
 git clone url path =  will clone to your folder your in windows git bash
 # ADDING BACK TO REPO
 git add . 
